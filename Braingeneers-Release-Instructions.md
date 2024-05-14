@@ -21,6 +21,8 @@
         git tag -a 'v0.1.0' -m 'v0.1.0'
         git push origin v0.1.0
 
+1. (Optional) Ensure you have PyPI access to push here: https://pypi.org/project/braingeneers/ .  If you do not have one already, mint a **PyPI** API token with permissions for this project here: https://pypi.org/manage/account/
+
 1. **PyPI** - **WARNING**: This step cannot be redone!
 
         pip install pip --upgrade
